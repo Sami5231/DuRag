@@ -1,0 +1,24 @@
+# Ignore PDF files
+data/pdfs/*
+!data/pdfs/.keep
+
+# Ignore email files
+data/emails/*
+!data/emails/.keep
+
+# Ignore chat files
+data/chats/*
+!data/chats/.keep
+local tools/*
+# Ignore logs, response history
+logs/
+*.json
+
+# Ignore system/IDE stuff
+.vscode/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore Docker artifacts
+*.tar
