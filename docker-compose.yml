@@ -1,0 +1,11 @@
+services:
+  ai-agent:
+    build: .
+    container_name: ai-agent
+    volumes:
+      - ./data:/app/data
+      - ./history:/app/history
+      - ./config:/app/config
+    ports:
+      - "8000:8000"
+    tty: true
