@@ -1,7 +1,7 @@
 # Ignore PDF files
 data/pdfs/*
 !data/pdfs/.keep
-
+local tools/*
 # Ignore email files
 data/emails/*
 !data/emails/.keep
@@ -9,7 +9,7 @@ data/emails/*
 # Ignore chat files
 data/chats/*
 !data/chats/.keep
-local tools/*
+
 # Ignore logs, response history
 logs/
 *.json
